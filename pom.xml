@@ -1,7 +1,8 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
-	<groupId>eu.inn.biometric.sign</groupId>
+	<groupId>com.viafirma</groupId>
 	<artifactId>bsi-core</artifactId>
+	<version>1.0.7</version>
 	<inceptionYear>2014</inceptionYear>
 	<description>BioSignIn (Biometric Signature Interface) Core</description>	
 	<organization>
@@ -106,27 +107,20 @@
 		<dependency>
 			<groupId>junit</groupId>
 			<artifactId>junit</artifactId>
-			<version>4.8.1</version>
+			<version>4.13.1</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>org.simpleframework</groupId>
-			<artifactId>simple-xml</artifactId>
+			<groupId>com.carrotsearch.thirdparty</groupId>
+			<artifactId>simple-xml-safe</artifactId>
 			<version>2.7.1</version>
 		</dependency>
 	</dependencies>
-	<scm>
-		<connection>scm:git:sh://github.com/biosignin/bsi-core.git</connection>
-		<developerConnection>scm:git:ssh://git@github.com/biosignin/bsi-core.git</developerConnection>
-		<url>https://github.com/biosignin/bsi-core</url>
-		<tag>HEAD</tag>
-	</scm>
 	<distributionManagement>
 		<repository>
-			<id>InnoveryRelease</id>
-			<name>Innovery Public Releases</name>
-			<url>http://developers.innovery.net/artifactory/public-release</url>
+			<id>viavansi</id>
+			<name>Viavansi Repository</name>
+			<url>http://repositorio.viavansi.com/libs-releases-local</url>
 		</repository>
 	</distributionManagement>
-	<version>1.0.0</version>
 </project>
