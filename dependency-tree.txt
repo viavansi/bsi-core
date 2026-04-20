@@ -1,0 +1,4 @@
+com.viafirma:bsi-core:jar:1.0.7
++- junit:junit:jar:4.13.1:test
+|  \- org.hamcrest:hamcrest-core:jar:1.3:test
+\- com.carrotsearch.thirdparty:simple-xml-safe:jar:2.7.1:compile
